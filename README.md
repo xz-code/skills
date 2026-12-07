@@ -9,6 +9,7 @@
 | **grilling** | 以设计树 + frontier 分轮追问的方式对方案做深度压力测试,直到达成共识;`grill-me` 是它的快捷入口 |
 | **apifox-import** | 接口文档平台 OpenAPI 批量导入助手,处理导入接口的静默失败坑 |
 | **find-skills** | 技能发现与安装助手,当用户询问"怎么实现 X""有没有相关的 skill"时自动触发 |
+| **skill-monitor** | 用 GitHub URL 监控远程仓库目录的文件变更,生成变更摘要,由用户决定是否更新(来自 [bd-dxg/skills](https://github.com/bd-dxg/skills),原样收录) |
 
 ## 仓库结构
 
@@ -18,6 +19,7 @@ skills/
 ├─ grill-me/
 ├─ find-skills/
 ├─ apifox-import/
+├─ skill-monitor/
 ├─ mcp.json
 └─ LICENSE
 ```
